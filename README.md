@@ -22,8 +22,8 @@ ResumeMake AI helps candidates craft ATS-friendly resumes, visualize resume/job 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Abhishek-code-ops/resume-make-ai.git
-cd resume-make-ai
+git clone https://github.com/Abhishek-code-ops/Resume-Make-AI.git
+cd Resume-Make-AI
 
 # 2. Install dependencies
 npm install
